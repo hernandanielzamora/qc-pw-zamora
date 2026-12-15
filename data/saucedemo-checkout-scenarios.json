@@ -13,5 +13,20 @@
       "total": "Total: $43.18",
       "confirmation": "Thank you for your order!"
     }
+  },
+  {
+    "scenario": "checkout exitoso con remera y body",
+    "products": ["Sauce Labs Bolt T-Shirt", "Sauce Labs Onesie"],
+    "customer": {
+      "firstName": "Ana",
+      "lastName": "Prueba",
+      "postalCode": "4400"
+    },
+    "expected": {
+      "subtotal": "Item total: $23.98",
+      "tax": "Tax: $1.92",
+      "total": "Total: $25.90",
+      "confirmation": "Thank you for your order!"
+    }
   }
 ]
