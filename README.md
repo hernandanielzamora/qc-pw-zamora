@@ -79,7 +79,7 @@ Para consultar la evidencia:
 - Prueba de comprobación: un total esperado de `$0.00` produjo el fallo esperado frente a `$25.90`. El JSON correcto se restauró inmediatamente; no se agregó un caso negativo a la suite.
 - TypeScript de SauceDemo: sin errores. La revisión global encuentra dos imports previos incorrectos de `../bookingModal` en `BookingBasePage.ts` y `BookingResultsPage.ts`, fuera del alcance.
 - La primera ejecución restringida falló con `ERR_NETWORK_ACCESS_DENIED`; al habilitar el acceso de red, pasó sin modificar los tests.
-- **Evidencia remota de CI pendiente**: la ejecución local no demuestra todavía que el PR pasó en GitHub Actions. Debe adjuntarse el enlace de la ejecución exitosa antes de entregar.
+- **CI aprobado en el [PR #2](https://github.com/hernandanielzamora/qc-pw-zamora/pull/2)**: [ejecución verificada](https://github.com/hernandanielzamora/qc-pw-zamora/actions/runs/49676376648) del commit `662cf9e`, con 19 pruebas aprobadas y artefacto `playwright-report` publicado y descargado. Al actualizar el PR, comprobar también el check del último commit antes de entregar.
 
 Las evidencias locales están en `output/tp-final/`, ignoradas por Git. Se conservan el baseline, el reporte final y el fallo intencional. No se versionan reportes generados ni credenciales nuevas.
 
