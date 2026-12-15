@@ -42,6 +42,13 @@ export class SauceInventoryPage {
     return this.productPrices.allTextContents();
   }
 
+  async getProductPrice(productName: string): Promise<string> {
+    return this.inventoryItems
+      .filter({ has: this.page.getByText(productName, { exact: true }) })
+      .locator('[data-test="inventory-item-price"]')
+      .innerText();
+  }
+
   async addProductToCart(productName: string): Promise<void> {
     await this.inventoryItems
       .filter({ hasText: productName })
