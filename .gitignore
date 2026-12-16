@@ -110,3 +110,6 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Word lock files (the document itself remains versioned)
+~$*.docx
