@@ -139,6 +139,8 @@ test.describe(
               await inventoryPage.addProductToCart(product);
             }
             await inventoryPage.openCart();
+            await cartPage.waitUntilLoaded();
+            expect(await cartPage.getItemCount()).toBe(scenario.products.length);
             expect(await cartPage.getItemNames()).toEqual(scenario.products);
           });
 
@@ -166,6 +168,7 @@ test.describe(
 
           await test.step("Finaliza el pedido y verifica la confirmación", async () => {
             await overviewPage.finish();
+            await expect(page).toHaveURL(/\/checkout-complete\.html$/);
             await expect
               .poll(() => completePage.getCompleteHeaderText())
               .toBe(scenario.expected.confirmation);
